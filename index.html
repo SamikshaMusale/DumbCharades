@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+
+  <title>Dumb Charades</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Dumb Charades</h1>
+  <p>Act it out, guess the word — no speaking allowed!</p>
+
+  <!-- Rules Section -->
+<div class="setup" id="rulesSection">
+  <h2>Game Rules</h2><br>
+  <p>
+    1. A random movie/word will be shown.<br><br>
+    2. One player acts it out; others guess.<br><br>
+    3. No speaking, lip-syncing, or writing.<br><br>
+    4. Each player has 30 seconds per turn.<br><br>
+    5. Guessed = 1 point. Skip = no point.
+  </p>
+  <button onclick="goToPlayerSetup()">Start</button>
+</div>
+
+  <!-- Player Setup -->
+<div class="player-setup" id="playerSetup" style="display: none;">
+  <h2>Enter Players</h2>
+  <label for="playerCount">Number of Players:</label>
+  <input type="number" id="playerCount" min="1" max="10" />
+  <div id="playerInputs"></div>
+  <button type="button" onclick="createPlayerInputs()" id="nextBtn">Next</button>
+  <button onclick="startGame()" id="beginGameBtn" style="display: none;">Begin Game</button>
+</div>
+
+  <!-- Begin Game Button -->
+<div class="begin-game" id="beginGame" style="display: none;">
+  <button onclick="startGame()">Begin Game</button>
+</div>
+
+  <!-- Game Section -->
+<div class="card" id="gameSection" style="display: none;">
+  <h2 id="currentPlayerName">Current Player: -</h2>
+  <div class="word-display" id="wordDisplay">🎬 Ready?</div>
+  <h3>⏱ Time Left: <span id="timerDisplay">30</span>s</h3>
+
+  <div class="button-group">
+    <button onclick="guessedCorrectly()">✅ Guessed</button>
+    <button onclick="skipMovie()">⏭ Skip</button>
+  </div>
+
+  <h3>Scoreboard</h3>
+  <ul id="scoreboard"></ul>
+</div>
+
+<div class="footer">Made with ❤️ for party fun!</div>
+</body>
+<script src="movies.js"></script>
+<script src="app.js"></script>
+</html>

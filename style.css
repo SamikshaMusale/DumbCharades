@@ -1,0 +1,187 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #C8C6D7;
+  color: #4A4063;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 3rem;
+  color: #4F1271;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 1.1rem;
+  color: #783F8E;
+  margin-bottom: 30px;
+}
+
+h2, h3 {
+  color: #4F1271;
+  margin-bottom: 15px;
+}
+
+/* Common Container Styles */
+.setup, .player-setup, .card {
+  background-color: #ffffff;
+  border: 2px solid #BFACC8;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(79, 18, 113, 0.1);
+  padding: 30px;
+  width: 90%;
+  max-width: 500px;
+  width: 100%;
+  margin-bottom: 30px;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Input Styling */
+input[type="number"],
+.player-name {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0 20px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  background-color: #f9f7fb;
+}
+
+/* Buttons */
+button {
+  background-color: #783F8E;
+  color: #FFFFFF;
+  border: none;
+  padding: 12px 26px;
+  border-radius: 30px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin: 10px;
+  transition: 0.3s ease all;
+  box-shadow: 0 4px 10px rgba(79, 18, 113, 0.1);
+}
+
+button:hover {
+  opacity: 1;
+  background-color: #4F1271;
+  transform: scale(1.05);
+}
+
+/* Word Display */
+.word-display {
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 20px 0;
+  color: #4A4063;
+  padding: 10px 20px;
+  background: #f4f0fa;
+  border-radius: 10px;
+  border: 1px dashed #783F8E;
+}
+
+/* Timer Display */
+#timerDisplay {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #4F1271;
+  margin: 10px 0 20px;
+}
+
+/* Scoreboard */
+#scoreboard {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+#scoreboard li {
+  font-size: 1rem;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #4A4063;
+}
+
+/* Buttons Group */
+.button-group {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+/* Footer */
+.footer {
+  margin-top: auto;
+  font-size: 0.9rem;
+  color: #3c305b;
+  opacity: 0.7;
+  padding: 20px;
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  .setup, .player-setup, .card {
+    padding: 20px;
+  }
+
+  button {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+
+  .word-display {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  p, h2, h3 {
+    font-size: 1rem;
+  }
+
+  button {
+    width: 100%;
+    margin: 8px 0;
+  }
+
+  .button-group {
+    flex-direction: column;
+  }
+
+  .word-display {
+    font-size: 1.2rem;
+  }
+}
